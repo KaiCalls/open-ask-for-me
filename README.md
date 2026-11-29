@@ -49,7 +49,7 @@ node bin/ask.mjs "How much is a tire change?" --businesses examples/businesses.c
 
 Ready for real calls:
 
-1. **Get a KaiCalls key** at [kaicalls.com](https://www.kaicalls.com/ai-agent-phone-number?utm_source=github&utm_medium=oss&utm_content=open-ask-for-me). A new account's first call to a US or Canada business line is free.
+1. **Get a KaiCalls key** at [kaicalls.com](https://www.kaicalls.com/ai-agent-phone-number?utm_source=github&utm_medium=oss&utm_content=open-ask-for-me). When you connect through your assistant, your first call to a US or Canada business line is free.
 2. `export KAICALLS_API_KEY=kc_live_...`
 3. Add `--live`. It shows you every call it is about to place and waits for you to type `CALL`.
 
@@ -183,7 +183,7 @@ KaiCalls adds its own server-side rules on top, like calling hours and no AI cal
 
 Same key, more tricks: when a shop calls your number back, Kai answers and takes the message.
 
-A new account's first call to a US or Canada business line is free. After that, calls run on a [plan](https://www.kaicalls.com/pricing?utm_source=github&utm_medium=oss&utm_content=open-ask-for-me).
+When you connect through your assistant, your first call to a US or Canada business line is free. After that, calls run on a [plan](https://www.kaicalls.com/pricing?utm_source=github&utm_medium=oss&utm_content=open-ask-for-me).
 
 ## Tests
 
